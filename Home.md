@@ -22,6 +22,7 @@ These are all the possible features that the game could implement, not all featu
 
 ### Monsters
 * Crawling-Thing
+(theme dependent)
 
 ### Environment
 * Door
