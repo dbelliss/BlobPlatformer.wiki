@@ -8,6 +8,9 @@ Play as a blob. Avoid traps, fight enemies, and navigate around obstacles to rea
 ## Roadmap For Game Features
 These are all the possible features that the game could implement, not all features need to be in game but used as a general guideline for development.
 
+### Pixel Standard
+???px
+
 ### Player
 * Standard movement (bouncy)
 * Launch blob ball (attack)
