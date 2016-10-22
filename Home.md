@@ -17,6 +17,8 @@ These are all the possible features that the game could implement, not all featu
 * Flames
 * Crusher
 * Spinning Blades
+* Extending spears
+* Arrow shooter
 
 ### Monsters
 * Crawling-Thing
