@@ -6,8 +6,16 @@ Play as a blob. Avoid traps, fight enemies, and navigate around obstacles to rea
 * Fantasy: Enter the dungeon, fight evil wizard.
 
 ## Roadmap For Game Features
+These are all the possible features that the game could implement, not all features need to be in game but used as a general guideline for development.
+
+### Player
+* Standard movement (bouncy)
+
 ### Traps
 * Spikes
+* Flames
+* Crusher
+* Spinning Blades
 
 ### Monsters
 * Crawling-Thing
@@ -18,5 +26,5 @@ Play as a blob. Avoid traps, fight enemies, and navigate around obstacles to rea
 * Room
 * Finish level flag
 
-### Pick-ups
+### Pick-ups (Special Abilities and Collectibles)
 (theme dependent, nothing for now)
