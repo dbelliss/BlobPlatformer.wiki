@@ -10,6 +10,7 @@ These are all the possible features that the game could implement, not all featu
 
 ### Player
 * Standard movement (bouncy)
+* Launch blob ball (attack)
 
 ### Traps
 * Spikes
