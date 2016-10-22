@@ -16,7 +16,7 @@ These are all the possible features that the game could implement, not all featu
 * Spikes
 * Flames
 * Crusher
-* Spinning Blades
+* Spinning blades
 * Extending spears
 * Arrow shooter
 
