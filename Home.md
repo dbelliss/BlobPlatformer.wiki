@@ -39,6 +39,7 @@ These are all the possible features that the game could implement. Not all of th
 
 ## RoadMap
 Ordered from most important to least important. Not a strict guideline.
+
 1. Player
 2. Monsters
 3. Traps
