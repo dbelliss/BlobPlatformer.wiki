@@ -1,19 +1,19 @@
 # BlobPlatformer
-Play as a blob. Avoid traps, fight enemies, and navigate around obstacles to reach the end of the level. BlobPlatformer is a pixel adventure platformer game.
+Play as a blob! Avoid traps, fight enemies, and navigate around obstacles to reach the end of the level. BlobPlatformer is a pixel adventure platformer game.
 
 ## Current Ideas for theme
 * Sci-Fi: Escape the science facility, fight the mad scientist.
 * Fantasy: Enter the dungeon, fight evil wizard.
 
-## Roadmap For Game Features
+## Potential Game Features
 These are all the possible features that the game could implement, not all features need to be in game but used as a general guideline for development.
 
 ### Pixel Standard
 ???px
 
 ### Player
-* Standard movement (bouncy)
-* Launch blob ball (attack)
+* Standard movement, slide, bounce
+* Launch blob ball (attack). Blob ball types: bouncy, sticky. Blob ball can serve as a utility to help navigate the environment.
 
 ### Traps
 * Spikes
@@ -21,7 +21,8 @@ These are all the possible features that the game could implement, not all featu
 * Crusher
 * Spinning blades
 * Extending spears
-* Arrow shooter
+* Arrow trap
+* Monster spawner
 
 ### Monsters
 * Crawling-Thing
