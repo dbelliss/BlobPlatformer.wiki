@@ -30,6 +30,8 @@ These are all the possible features that the game could implement. Not all of th
 
 ### Environment
 * Door
+* Wall
+* Floor
 * Bridge
 * Room
 * Finish level flag
