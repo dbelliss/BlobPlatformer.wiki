@@ -2,7 +2,6 @@
 Play as a blob! Avoid traps, fight enemies, and navigate around obstacles to reach the end of the level. BlobPlatformer is a pixel adventure platformer game.
 
 ## Current Ideas for theme
-* Sci-Fi: Escape the science facility, fight the mad scientist.
 * Fantasy: Enter the dungeon, fight evil wizard.
 
 ## Potential Game Features
