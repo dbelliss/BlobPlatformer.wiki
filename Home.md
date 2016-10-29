@@ -2,7 +2,7 @@
 Play as a blob! Avoid traps, fight enemies, and navigate around obstacles to reach the end of the level. BlobPlatformer is a pixel adventure platformer game.
 
 ## Current Ideas for theme
-* Fantasy: Enter the dungeon, fight evil wizard.
+* Fantasy: Enter the dungeon and get to the source of evil. Boss battle: fight the evil wizard.
 
 ## Potential Game Features
 These are all the possible features that the game could implement. Not all of the features need to be in the game but this is used as a general guideline for development.
@@ -12,7 +12,7 @@ These are all the possible features that the game could implement. Not all of th
 
 ### Player
 * Standard movement, slide, bounce
-* Launch blob ball (attack). Blob ball types: bouncy, sticky. Blob ball can serve as a utility to help navigate the environment.
+* Launch blob ball (attack). Blob ball types: bouncy, sticky.
 
 ### Traps
 * Spikes
