@@ -28,6 +28,7 @@ These are all the possible features that the game could implement. Not all of th
 (theme dependent)
 
 ### Environment
+* Platform (underside passable)
 * Door
 * Wall
 * Floor
