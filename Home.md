@@ -8,7 +8,7 @@ Play as a blob! Avoid traps, fight enemies, and navigate around obstacles to rea
 These are all the possible features that the game could implement. Not all of the features need to be in the game but this is used as a general guideline for development.
 
 ### Pixel Standard
-???px
+256px
 
 ### Player
 * Standard movement, slide, bounce
