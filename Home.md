@@ -22,9 +22,11 @@ These are all the possible features that the game could implement. Not all of th
 * Extending spears
 * Bow and arrow trap
 * Monster spawner
+* Chest mimic
 
 ### Monsters
 * Crawling-Thing
+* Zombie
 (theme dependent)
 
 ### Environment
