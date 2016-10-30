@@ -8,7 +8,7 @@
 1. Right-click desired location on your computer
 1. Click on "Git Bash Here"
 1. Type and enter: `git clone URL_HERE`
-1. Type and enter: `cd DIRECTORY_NAME` This will move you into the directory, alternatively, you can just right-click inside the directory and "Git Bash Here". You should be in the master branch of the repository indicated by the "master" keyword in parentheses.
+1. Type and enter: `cd DIRECTORY_NAME` This will move you into the directory of our project, alternatively, you can just right-click inside the directory of our project and "Git Bash Here". You should be in the master branch of the repository by now indicated by the "master" keyword in parentheses.
 
 ## Step 3 - Make a branch
 Every time you want to work on something, create a branch for it. This will help isolate work and prevent conflicts with other people when merging back to the main branch.
