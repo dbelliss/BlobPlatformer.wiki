@@ -23,7 +23,7 @@ Now that you have finished making your changes to the project, its time to uploa
 
 1. Type and enter: `git add .` This will add all changes within the directory. Alternatively, `git add -A`
 1. Type and enter: `git status` This will show you the items you are preparing to commit
-1. Type and enter: `git commit -m "MESSAGE_RELEVANT_TO_CHANGES"` When writing a message, specify what you added, changed, or deleted. You can also omit the quotation marks to go into VIM but keep the message all in one line. The commit command saves the changes into your local computer
+1. Type and enter: `git commit -m "MESSAGE_RELEVANT_TO_CHANGES"` When writing a message, specify what you added, changed, or deleted. You can also omit the quotation marks to go into VIM but keep the message all in one line. This commit command saves the changes locally into your computer
 1. Type and enter: `git push origin branch_name` This command saves the changes to the online repository where everyone can view. If you are wondering the meaning of origin, it is the remote repository url. This means you are pushing to the branch of the repository. Use `git remote -v` to see which remote repository you are using
 1. Type and enter: `git status` once more to check if everything is ok
 
@@ -47,8 +47,9 @@ While working on this project other members may have merged their stable branche
 There should be no problem pulling from master since all of your edits should be in other branches
 
 ## Other helpful stuff
-* If you accidentally added somthing you didnt want to add use `git reset`
-* If you accidentally committed something you didn't want to commit use `git reset --soft HEAD~1` to remove the commit but keep the information. Use `git reset --hard HEAD~1` to remove the commit and delete the information
+* If you accidentally added somthing you didn't want to add use `git reset`
+* If you accidentally committed something "locally" you didn't want to commit use `git reset --soft HEAD~1` to remove the local commit but keep the information. Use `git reset --hard HEAD~1` to remove the commit and delete the information
+* If you accidentally pushed something you didn't want to push, you have to do another push with the correct changes
 * Bash will remember changes even if you exit the application so local changes are saved
 * `git log` will show you the commit history
 * Refer to https://confluence.atlassian.com/bitbucketserver/basic-git-commands-776639767.html for simple information about git
