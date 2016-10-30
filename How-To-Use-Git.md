@@ -30,7 +30,7 @@ Now that you have finished making your changes to the project, its time to put y
 After your first push from your branch, everyone is able to see your branch and your commits from the online repository. Other members can also help contribute to a branch.
 
 ## Step 5 - Merge branch with master branch
-At this point if the branch you are working on is stable (meaning no bugs), merge it with the master branch
+At this point the branch you are working on is stable (meaning no bugs), merge it with the master branch
 
 ## Step 6 - Retrieve what others have merged to master branch
 While working on this project other members may have merged their stable branches with the master branch.
