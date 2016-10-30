@@ -42,8 +42,8 @@ There should be no problem pulling from master since all of your edits should be
 
 ## Other helpful stuff
 * If you accidentally added somthing you didnt want to add use `git reset`
-* If you accidentally committed something you didn't want to commit use `git reset --soft HEAD~1` to remove the commit but keep the information. Use `git reset --hard HEAD~1` to remove the commit and delete the information.
+* If you accidentally committed something you didn't want to commit use `git reset --soft HEAD~1` to remove the commit but keep the information. Use `git reset --hard HEAD~1` to remove the commit and delete the information
 * Bash will remember changes even if you exit the application so local changes are saved
 * `git log` will show you the commit history
-* Refer to https://confluence.atlassian.com/bitbucketserver/basic-git-commands-776639767.html for simple information
-* Refer to https://git-scm.com/docs for more detailed information
+* Refer to https://confluence.atlassian.com/bitbucketserver/basic-git-commands-776639767.html for simple information about git
+* Refer to https://git-scm.com/docs for detailed information about git
