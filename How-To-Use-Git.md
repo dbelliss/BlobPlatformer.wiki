@@ -19,7 +19,7 @@ Every time you want to work on something, create a branch for it. This will help
 From this point make changes to the project while you are inside this branch. Remember not to edit anything else besides what the branch specifies. If you need to edit something unrelated to your branch, please create another branch and edit that one. Even if it is a small edit create another branch specific to that edit.
 
 ## Step 4 - Add, commit, and push
-Now that you have finished making your changes to the project its time to put your changes onto the branch where everyone can view it
+Now that you have finished making your changes to the project, its time to put your changes to the branch where everyone see online.
 
 1. Type and enter: `git add .` This will add all changes within the directory. Alternatively, `git add -A`
 1. Type and enter: `git status` This will show you the items you are preparing to commit
