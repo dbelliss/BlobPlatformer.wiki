@@ -47,8 +47,8 @@ While working on this project other members may have merged their stable branche
 There should be no problem pulling from master since all of your edits should be in other branches
 
 ## Other helpful stuff
-* If you accidentally added somthing you didn't want to add use `git reset`
-* If you accidentally committed something "locally" you didn't want to commit use `git reset --soft HEAD~1` to remove the local commit but keep the information. Use `git reset --hard HEAD~1` to remove the commit and delete the information
+* If you accidentally added something you didn't want to add, use `git reset`
+* If you accidentally committed something "locally" you didn't want to commit, use `git reset --soft HEAD~1` to remove the local commit but keep the information. Use `git reset --hard HEAD~1` to remove the commit and delete the information
 * If you accidentally pushed something you didn't want to push, you have to do another push with the correct changes
 * Bash will remember changes even if you exit the application so local changes are saved
 * `git log` will show you the commit history
