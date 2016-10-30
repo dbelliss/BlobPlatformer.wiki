@@ -18,8 +18,8 @@ Every time you want to work on something, create a branch for it. This will help
 
 From this point make changes to the project while you are inside this branch. Remember not to edit anything else besides what the branch specifies. If you need to edit something unrelated to your branch, please create another branch and edit that one. Even if it is a small edit create another branch specific to that edit.
 
-## Step 4 - Add, commit, and push
-Now that you have finished making your changes to the project, its time to put your changes to the branch where everyone see online.
+## Step 4 - Add, commit, and push to branch
+Now that you have finished making your changes to the project, its time to upload your changes to the branch where everyone see online.
 
 1. Type and enter: `git add .` This will add all changes within the directory. Alternatively, `git add -A`
 1. Type and enter: `git status` This will show you the items you are preparing to commit
@@ -27,16 +27,22 @@ Now that you have finished making your changes to the project, its time to put y
 1. Type and enter: `git push origin branch_name` This command saves the changes to the online repository where everyone can view. If you are wondering the meaning of origin, it is the remote repository url. This means you are pushing to the branch of the repository. Use `git remote -v` to see which remote repository you are using
 1. Type and enter: `git status` once more to check if everything is ok
 
-After your first push from your branch, everyone is able to see your branch and your commits from the online repository. Other members can also help contribute to a branch.
+After your first push from your branch, everyone is able to see your branch and your commits from the repository online. Other members can also help contribute to that branch.
 
 ## Step 5 - Merge branch with master branch
-At this point the branch you are working on is stable (meaning no bugs), merge it with the master branch
+At this point the branch you are working on is stable (meaning no bugs), procede to merge it with the master branch
 
-## Step 6 - Retrieve what others have merged to master branch
+1. Change branch location to master: `git checkout master`
+1. Retrieve the latest changes from master: `git pull`
+1. Merge your stable branch with the master branch: `git merge origin branch_name`
+1. Fix any conflicts
+1. Once master branch is stable, delete the branch: `git branch -d branch_name`
+
+## Step 6 - Retrieve what others have merged with master branch
 While working on this project other members may have merged their stable branches with the master branch.
 
 1. Change branch location to master: `git checkout master`
-1. Retrieve the latest master changes: `git pull`
+1. Retrieve the latest changes from master: `git pull`
 
 There should be no problem pulling from master since all of your edits should be in other branches
 
