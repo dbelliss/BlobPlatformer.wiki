@@ -36,7 +36,7 @@ Now that you have published your branch to the remote repository, your team memb
 1. Check if you are behind in commits: `git status`
 1. Retrieve the latest changes from branch_name: `git pull`
 
-A way to get a notification if someone pushed to your branch is through email. Otherwise, you would have to check using `git status` consistently.
+A way to get a notification if someone pushed to your branch is through email. This email notification can only be activated by the **owner** of the repository. Otherwise, you would have to check using `git status` consistently.
 
 ## Step 6 - Merge branch with master branch
 At this point the branch you are working on is stable (meaning no bugs), procede to merge it with the master branch
