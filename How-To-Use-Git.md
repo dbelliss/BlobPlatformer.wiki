@@ -40,7 +40,7 @@ Now that you have published your branch to the remote repository, your team memb
 
 1. Change branch location to branch_name: `git checkout branch_name`
 1. Check if you are behind in commits: `git status`
-1. Retrieve the latest changes from branch_name: `git pull`
+1. Retrieve the latest changes from branch_name: `git pull origin branch_name`
 
 A way to get a notification if someone pushed to your branch is through email. This email notification can only be activated by the **owner** of the repository. Otherwise, you would have to check using `git status` consistently.
 
@@ -48,7 +48,7 @@ A way to get a notification if someone pushed to your branch is through email. T
 At this point the branch you are working on is stable (meaning no bugs), procede to merge it with the master branch
 
 1. Change branch location to master: `git checkout master`
-1. Retrieve the latest changes from master: `git pull`
+1. Retrieve the latest changes from master: `git pull origin master`
 1. Merge your stable branch with the master branch: `git merge origin branch_name`
 1. Fix any conflicts
 1. Once master branch is stable, delete the branch: `git branch -d branch_name`
@@ -57,7 +57,7 @@ At this point the branch you are working on is stable (meaning no bugs), procede
 While working on this project other members may have merged their stable branches with the master branch.
 
 1. Change branch location to master: `git checkout master`
-1. Retrieve the latest changes from master: `git pull`
+1. Retrieve the latest changes from master: `git pull origin master`
 
 There should be no problem pulling from master since all of your edits should be in other branches
 
