@@ -35,12 +35,14 @@ Now that you have finished making your changes to the project, its time to uploa
 
 After your first push from your branch, everyone is able to see your branch and your commits from the repository online. Other members can also help contribute to that branch.
 
-## Step 6 - Updating your branch
-Now that you have published your branch to the remote repository, your team members may push to the branch. Normally we have one person working on one branch at a time but another member may choose to contribute to the branch. Now if a person pushes to the branch that means you are working on an older version of the branch. You must update your branch to the latest one.
+## Step 6 - Update your branch
+Now that you have published your branch to the remote repository, your team members may push to the branch. Normally we have one person working on one branch at a time but another member may choose to contribute to the branch. Now if a person pushes to the branch that means you are working on an older version of the branch. You must update your branch to the latest one. Once you updated your branch within itself, update your branch relative to master
 
 1. Change branch location to branch_name: `git checkout branch_name`
 1. Check if you are behind in commits: `git status`
 1. Fetch and merge the latest changes from branch_name: `git pull origin branch_name`
+1. Fetch and merge the latest changes from master to your branch: `git pull origin master`
+1. Fix any conflicts
 
 A way to get a notification if someone pushed to your branch is through email. This email notification can only be activated by the **owner** of the repository. Otherwise, you would have to check using `git status` consistently.
 
@@ -49,8 +51,8 @@ At this point the branch you are working on is stable (meaning no bugs), procede
 
 1. Change branch location to master: `git checkout master`
 1. Fetch and merge the latest changes from master: `git pull origin master`
-1. Merge your stable branch with the master branch: `git pull origin branch_name`
-1. Fix any conflicts
+1. Fetch and merge your stable branch with the master branch: `git pull origin branch_name`
+1. Fix any conflicts (if any exists, it should have been resolved from step 6 fetching and merging)
 1. Once master branch is stable, delete the branch: `git branch -d branch_name`
 
 ## Step 8 - Updating master branch
