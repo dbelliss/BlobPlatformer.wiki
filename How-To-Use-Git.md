@@ -55,7 +55,8 @@ At this point the branch you are working on is stable (meaning no bugs), procede
 1. Fetch and merge your stable branch with the master branch: `git pull origin branch_name`
 1. Fix any conflicts (if any exists, it should have been resolved from step 6 fetching and merging)
 1. Push the finalized master branch: `git push origin master`
-1. Once master branch is stable, delete the developmental branch: `git branch -d branch_name`
+1. Once master branch is stable, delete the developmental branch locally : `git branch -d branch_name`
+1. Then delete the developmental branch remotely `git push origin --delete branch_name`
 
 ## Other helpful stuff
 * If you accidentally added something you didn't want to add, use `git reset`
