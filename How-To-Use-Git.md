@@ -22,7 +22,7 @@ Every time you want to work on something, create a branch for it. This will help
 1. Type and enter: `git branch branch_name` Please keep branch name lowercase with underscores
 1. Type and enter: `git checkout branch_name` This will move you into the branch you made. `git checkout master` will move you back onto the main branch
 
-From this point make changes to the project while you are inside this branch. Remember not to edit anything else besides what the branch specifies. If you need to edit something unrelated to your branch, please create another branch and edit that one. Even if it is a small edit create another branch specific to that edit.
+From this point, make changes to the project while you are inside this branch. Remember not to edit anything else besides what the branch specifies. If you need to edit something unrelated to your branch, please create another branch and edit that one. If it is an extremely small edit and stable then it would be fine to push directly to master. Anything developmental should be on branches.
 
 ## Step 5 - Add, commit, and push to branch
 Now that you have finished making your changes to the project, its time to upload your changes to the branch where everyone see online.
@@ -54,14 +54,6 @@ At this point the branch you are working on is stable (meaning no bugs), procede
 1. Fetch and merge your stable branch with the master branch: `git pull origin branch_name`
 1. Fix any conflicts (if any exists, it should have been resolved from step 6 fetching and merging)
 1. Once master branch is stable, delete the branch: `git branch -d branch_name`
-
-## Step 8 - Updating master branch
-While working on this project other members may have merged their stable branches with the master branch.
-
-1. Change branch location to master: `git checkout master`
-1. Fetch and merge the latest changes from master: `git pull origin master`
-
-There should be no problem pulling from master since all of your edits should be in other branches
 
 ## Other helpful stuff
 * If you accidentally added something you didn't want to add, use `git reset`
