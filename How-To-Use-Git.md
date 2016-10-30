@@ -11,7 +11,7 @@
 1. Type and enter: `cd DIRECTORY_NAME` This will move you into the directory of our project, alternatively, you can just right-click inside the directory of our project and "Git Bash Here". You should be in the master branch of the repository by now indicated by the "master" keyword in parentheses.
 
 ## Step 3 - Make a branch
-Every time you want to work on something, create a branch for it. This will help isolate work and prevent conflicts with other people when merging back to the main branch. Keep the branch name specific and not too general. We want to avoid conflicts.
+Every time you want to work on something, create a branch for it. This will help isolate work and prevent conflicts with other people when merging back to the master branch. Keep the branch name specific and not too general. We want to avoid conflicts.
 
 1. Type and enter: `git branch branch_name` Please keep branch name lowercase with underscores
 1. Type and enter: `git checkout branch_name` This will move you into the branch you made. `git checkout master` will move you back onto the main branch
