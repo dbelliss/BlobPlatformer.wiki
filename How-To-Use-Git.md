@@ -29,7 +29,7 @@ Now that you have finished making your changes to the project, its time to uploa
 
 After your first push from your branch, everyone is able to see your branch and your commits from the repository online. Other members can also help contribute to that branch.
 
-## Step 5 - Pull latest changes from branch consistently
+## Step 5 - Updating your branch
 Now that you have published your branch to the remote repository, your team members may push to the branch. Normally we have one person working on one branch at a time but another member may choose to contribute to the branch. Now if a person pushes to the branch that means you are working on an older version of the branch. You must update your branch to the latest one.
 
 1. Change branch location to branch_name: `git checkout branch_name`
@@ -47,7 +47,7 @@ At this point the branch you are working on is stable (meaning no bugs), procede
 1. Fix any conflicts
 1. Once master branch is stable, delete the branch: `git branch -d branch_name`
 
-## Step 7 - Retrieve what others have merged with master branch
+## Step 7 - Updating master branch
 While working on this project other members may have merged their stable branches with the master branch.
 
 1. Change branch location to master: `git checkout master`
