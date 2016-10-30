@@ -25,6 +25,7 @@ Now that you have finished making your changes to the project its time to put yo
 1. Type and enter: `git status` This will show you the items you are preparing to commit
 1. Type and enter: `git commit -m "MESSAGE_RELEVANT_TO_CHANGES"` When writing a message, specify what you added, changed, or deleted. You can also omit the quotation marks to go into VIM but keep the message all in one line. The commit command saves the changes into your local computer
 1. Type and enter: `git push origin branch_name` This command saves the changes to the online repository where everyone can view. If you are wondering the meaning of origin, it is the remote repository url. Use `git remote -v` to see which remote you are using
+1. Type and enter: `git status` once more to check if everything is ok
 
 ## Other helpful stuff
 * If you accidentally added somthing you didnt want to add use `git reset`
