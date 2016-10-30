@@ -11,14 +11,14 @@
 1. Type and enter: `cd DIRECTORY_NAME` This will move you into the directory of our project, alternatively, you can just right-click inside the directory of our project and "Git Bash Here". You should be in the master branch of the repository by now indicated by the "master" keyword in parentheses.
 
 ## Step 3 - Make a branch
-Every time you want to work on something, create a branch for it. This will help isolate work and prevent conflicts with other people when merging back to the main branch.
+Every time you want to work on something, create a branch for it. This will help isolate work and prevent conflicts with other people when merging back to the main branch. Keep the branch name specific and not too general. We want to avoid conflicts.
 
 1. Type and enter: `git branch branch_name` Please keep branch name lowercase with underscores
 1. Type and enter: `git checkout branch_name` This will move you into the branch you made. `git checkout master` will move you back onto the main branch
 
-From this point make changes to the project while you are inside this branch
+From this point make changes to the project while you are inside this branch. Remember not to edit anything else besides what the branch specifies. If you need to edit something unrelated to your branch, please create another branch and edit that one. Even if it is a small edit create another branch specific to that edit.
 
-## Step 4 - Add changes, commit, and push
+## Step 4 - Add, commit, and push
 Now that you have finished making your changes to the project its time to put your changes onto the branch where everyone can view it
 
 1. Type and enter: `git add .` This will add all changes within the directory. Alternatively, `git add -A`
@@ -26,6 +26,19 @@ Now that you have finished making your changes to the project its time to put yo
 1. Type and enter: `git commit -m "MESSAGE_RELEVANT_TO_CHANGES"` When writing a message, specify what you added, changed, or deleted. You can also omit the quotation marks to go into VIM but keep the message all in one line. The commit command saves the changes into your local computer
 1. Type and enter: `git push origin branch_name` This command saves the changes to the online repository where everyone can view. If you are wondering the meaning of origin, it is the remote repository url. This means you are pushing to the branch of the repository. Use `git remote -v` to see which remote repository you are using
 1. Type and enter: `git status` once more to check if everything is ok
+
+After your first push from your branch, everyone is able to see your branch and your commits from the online repository. Other members can also help contribute to a branch.
+
+## Step 5 - Merge branch with master branch
+At this point if the branch you are working on is stable (meaning no bugs), merge it with the master branch
+
+## Step 6 - Retrieve what others have merged to master branch
+While working on this project other members may have merged their stable branches with the master branch.
+
+1. Change branch location to master: `git checkout master`
+1. Retrieve the latest master changes: `git pull`
+
+There should be no problem pulling from master since all of your edits should be in other branches
 
 ## Other helpful stuff
 * If you accidentally added somthing you didnt want to add use `git reset`
