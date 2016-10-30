@@ -56,12 +56,13 @@ At this point the branch you are working on is stable (meaning no bugs), procede
 1. Fix any conflicts (if any exists, it should have been resolved from step 6 fetching and merging)
 1. Push the finalized master branch: `git push origin master`
 1. Once master branch is stable, delete the developmental branch locally : `git branch -d branch_name`
-1. Then delete the developmental branch remotely `git push origin --delete branch_name`
+1. Then delete the developmental branch remotely: `git push origin --delete branch_name`
 
 ## Other helpful stuff
 * If you accidentally added something you didn't want to add, use `git reset`
 * If you accidentally committed something "locally" you didn't want to commit, use `git reset --soft HEAD~1` to remove the local commit but keep the information. Use `git reset --hard HEAD~1` to remove the local commit and delete the information
 * If you accidentally pushed something you didn't want to push, you have to do another push with the correct changes
+* To reduce clutter and merge conflicts, apply the gitignore file to your branch. If you do not have the gitignore file then get it from the master branch: `git checkout master -- .gitignore` then apply it: `git rm -r --cached .` `git add .` `git commit -m "gitignore applied"`
 * Bash will remember changes even if you exit the application so local changes are saved
 * `git log` will show you the commit history
 * Refer to https://confluence.atlassian.com/bitbucketserver/basic-git-commands-776639767.html for simple information about git
