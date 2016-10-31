@@ -24,6 +24,8 @@ Every time you want to work on something, create a branch for it. This will help
 
 From this point, make changes to the project while you are inside this branch. Remember not to edit anything else besides what the branch specifies. If you need to edit something unrelated to your branch, please create another branch and edit that one. If it is an extremely small edit and stable then it would be fine to push directly to master. Anything developmental should be on branches.
 
+!!! Please make a seperate scene in unity when working on your branch, this will prevent merge conflicts.
+
 ## Step 5 - Add, commit, and push to branch
 Now that you have finished making your changes to the project, its time to upload your changes to the branch where everyone could see online.
 
