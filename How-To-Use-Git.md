@@ -38,11 +38,13 @@ Now that you have finished making your changes to the project, its time to uploa
 After your first push from your branch, everyone is able to see your branch and your commits from the repository online. Other members can also help contribute to that branch.
 
 ## Step 6 - Update your branch
-Now that you have published your branch to the remote repository, your team members may push to the branch. Normally we have one person working on one branch at a time but another member may choose to contribute to the branch. Now if a person pushes to the branch that means you are working on an older version of the branch. You must update your branch to the latest one. Once you updated your branch within itself, update your branch relative to master
+Now that you have published your branch to the remote repository, your team members may push to the branch. Normally we have one person working on one branch at a time but another member may choose to contribute to the branch. Now if a person pushes to the branch that means you are working on an older version of the branch. You must update your branch to the latest one.
 
 1. Change branch location to branch_name: `git checkout branch_name`
 1. Check if you are behind in commits: `git status`
 1. Fetch and merge the latest changes from branch_name: `git pull origin branch_name`
+
+**(Optional)** Once you updated your branch within itself, update your branch relative to master. You can do these optional steps to test your branch with the latest stable version
 1. Fetch and merge the latest changes from master to your branch: `git pull origin master`
 1. Fix any conflicts
 1. Push the updated branch: `git push origin branch_name`
@@ -55,7 +57,7 @@ At this point the branch you are working on is stable (meaning no bugs), procede
 1. Change branch location to master: `git checkout master`
 1. Fetch and merge the latest changes from master: `git pull origin master`
 1. Fetch and merge your stable branch with the master branch: `git pull origin branch_name`
-1. Fix any conflicts (if any exists, it should have been resolved from step 6 fetching and merging)
+1. Fix any conflicts (if you did step 6 optional it should be resolved already)
 1. Push the finalized master branch: `git push origin master`
 1. Once master branch is stable, delete the developmental branch locally : `git branch -d branch_name`
 1. Then delete the developmental branch remotely: `git push origin --delete branch_name`
