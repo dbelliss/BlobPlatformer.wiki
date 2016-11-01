@@ -45,6 +45,7 @@ Now that you have published your branch to the remote repository, your team memb
 1. Fetch and merge the latest changes from branch_name: `git pull origin branch_name`
 
 **(Optional)** Once you updated your branch within itself, update your branch relative to master. You can do these optional steps to test your branch with the latest stable version
+
 1. Fetch and merge the latest changes from master to your branch: `git pull origin master`
 1. Fix any conflicts
 1. Push the updated branch: `git push origin branch_name`
