@@ -13,6 +13,8 @@ These are all the possible features that the game could implement. Not all of th
 ### Player
 * Standard movement, slide, bounce
 * Launch blob ball (attack). Blob ball types: bouncy, sticky.
+* Interact with up key
+* Pick up with down key
 
 ### Traps
 * Spikes
@@ -23,6 +25,7 @@ These are all the possible features that the game could implement. Not all of th
 * Bow and arrow trap
 * Monster spawner
 * Chest mimic
+* Trapdoor
 
 ### Monsters
 * Crawling-Thing
@@ -37,6 +40,7 @@ These are all the possible features that the game could implement. Not all of th
 * Bridge
 * Room
 * Finish level flag
+* Lever
 
 ### Pick-ups (Special Abilities and Collectibles)
 (theme dependent, nothing for now)
