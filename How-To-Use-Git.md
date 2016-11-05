@@ -70,6 +70,5 @@ At this point the branch you are working on is stable (meaning no bugs), procede
 * To reduce clutter and merge conflicts, apply the gitignore file to your branch. If you do not have the gitignore file then get it from the master branch: `git checkout master -- .gitignore` then apply it: `git rm -r --cached .` `git add .` `git commit -m "gitignore applied"`
 * Bash will remember changes even if you exit the application so local changes are saved
 * `git log` will show you the commit history
-* `git pull --all` will update all branches
 * Refer to https://confluence.atlassian.com/bitbucketserver/basic-git-commands-776639767.html for simple information about git
 * Refer to https://git-scm.com/docs for detailed information about git
