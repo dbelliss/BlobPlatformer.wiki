@@ -27,6 +27,7 @@ These are all the possible features that the game could implement. Not all of th
 * Chest mimic
 * Trapdoor
 * Boulder trap
+* Brittle ground
 
 ### Monsters
 * Crawling-Thing
